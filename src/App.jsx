@@ -92,9 +92,9 @@ export default function App() {
     } else if (route === '/certificate') {
       document.title = 'DOC-20261209-WA0032.pdf';
     } else if (route.startsWith('/verify')) {
-      document.title = 'Verify Certificate | Branding';
+      document.title = 'Verify Certificate | Infosys Springboard';
     } else {
-      document.title = `${certData.course} | Branding`;
+      document.title = `${certData.course} | Infosys Springboard`;
     }
   }, [route, certData]);
 
@@ -188,7 +188,7 @@ export default function App() {
                 <div style={{ fontSize: 12.5, color: '#444746', marginTop: 1 }}>
                   {downloadBanner === 'downloading'
                     ? 'See notification for download status'
-                    : `${certData.id.slice(0, 12)}...pdf · Branding`}
+                    : `${certData.id.slice(0, 12)}...pdf · Infosys Springboard`}
                 </div>
               </div>
             </div>

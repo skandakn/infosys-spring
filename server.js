@@ -14,7 +14,7 @@ const DEFAULT_CERT = {
   course: 'Version control with GIT',
   completedOn: 'December 2, 2026',
   issuedOn: 'Thursday, December 3, 2026',
-  brand: 'Branding',
+  brand: 'Infosys Springboard',
   signatory: 'R. Deshmukh',
   signatoryTitle1: 'Senior Vice President and Head',
   signatoryTitle2: 'Education, Training and Assessment',
@@ -92,7 +92,7 @@ app.get('/api/certificate.pdf', async (req, res) => {
     doc
       .fillColor('#007cc3')
       .font('Helvetica-Bold')
-      .fontSize(26)
+      .fontSize(22)
       .text(cert.brand, 0, 44, { align: 'center', width: pageW });
 
     doc
@@ -156,14 +156,14 @@ app.get('/api/certificate.pdf', async (req, res) => {
     doc
       .fillColor('#007cc3')
       .font('Helvetica-Bold')
-      .fontSize(21)
+      .fontSize(18)
       .text(cert.brand, 0, brandY, { align: 'center', width: pageW });
 
     doc
       .strokeColor('#d6613e')
       .lineWidth(2.2)
-      .moveTo(centerX - 42, brandY + 26)
-      .lineTo(centerX + 42, brandY + 26)
+      .moveTo(centerX - 90, brandY + 26)
+      .lineTo(centerX + 90, brandY + 26)
       .stroke();
 
     doc

@@ -1,6 +1,6 @@
-# Branding — Version control with GIT Mobile Web App
+# Infosys Springboard — Version control with GIT Mobile Web App
 
-Interactive mobile-first web experience replicating the email-to-course-to-certificate flow for **Version control with GIT**, rebranded to **Branding**.
+Interactive mobile-first web experience replicating the email-to-course-to-certificate flow for **Version control with GIT**, branded as **Infosys Springboard**.
 
 ## Quick Start
 
