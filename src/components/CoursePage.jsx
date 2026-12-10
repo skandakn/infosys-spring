@@ -10,7 +10,7 @@ export function CoursePage({
   onReplayIntro,
   onOpenCustomize,
 }) {
-  const [expandedDesc, setExpandedDesc] = useState(false);
+  const [expandedDesc, setExpandedDesc] = useState(true);
   const [showProgressTip, setShowProgressTip] = useState(false);
   const [showMenu, setShowMenu] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
@@ -387,9 +387,9 @@ export function CoursePage({
         >
           {expandedDesc ? (
             <>
-              This 14-video lab course is the second in a 3-course series on learning how to use Git and
-              GitHub. In this hands-on course on Git, participants will solidify their understanding of
-              repositories, commits, branching, merging, and collaborative workflows.{' '}
+              Master essential version control concepts, repository management, branching, merging,
+              and collaborative workflows using Git. You will practice hands-on exercises to track
+              history, resolve conflicts, and manage projects with confidence.{' '}
               <button
                 onClick={() => setExpandedDesc(false)}
                 style={{
@@ -406,8 +406,8 @@ export function CoursePage({
             </>
           ) : (
             <>
-              This 14-video lab course is the second in a 3-course series on learning how to use Git and
-              GitHub. In this hands-on course on Git, participants will solidify their u...{' '}
+              Master essential version control concepts, repository management, branching, merging,
+              and collaborative workflows u...{' '}
               <button
                 onClick={() => setExpandedDesc(true)}
                 style={{

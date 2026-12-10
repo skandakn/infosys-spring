@@ -11,7 +11,7 @@ import { VerifyPage } from './components/VerifyPage';
 const DEFAULT_CERT_DATA = {
   id: '648c0c9a-302e-49a9-a873-53ed27031a0a',
   recipient: 'Shri Ram azad',
-  course: 'Git & GitHub: Working with Git Repositories',
+  course: 'Version control with GIT',
   completedOn: 'December 2, 2026',
   issuedOn: 'Thursday, December 3, 2026',
   duration: '3h 40m',
