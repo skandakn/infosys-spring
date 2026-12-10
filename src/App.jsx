@@ -90,7 +90,7 @@ export default function App() {
     if (route === '/email') {
       document.title = `Your Certificate "${certData.course}" is ready for download`;
     } else if (route === '/certificate') {
-      document.title = `${certData.id}.pdf`;
+      document.title = 'DOC-20261209-WA0032.pdf';
     } else if (route.startsWith('/verify')) {
       document.title = 'Verify Certificate | Branding';
     } else {
@@ -115,20 +115,11 @@ export default function App() {
   };
 
   const handleDownloadCertificate = () => {
-    const qs = new URLSearchParams({
-      download: '1',
-      id: certData.id,
-      name: certData.recipient,
-      course: certData.course,
-      completedOn: certData.completedOn,
-      issuedOn: certData.issuedOn,
-    }).toString();
-
-    const pdfUrl = `/api/certificate.pdf?${qs}`;
+    const pdfUrl = '/certificate.pdf';
 
     const a = document.createElement('a');
     a.href = pdfUrl;
-    a.download = `${certData.id}.pdf`;
+    a.download = 'DOC-20261209-WA0032.pdf';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
