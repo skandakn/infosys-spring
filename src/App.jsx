@@ -20,7 +20,7 @@ const DEFAULT_CERT_DATA = {
 
 function loadInitialCertData() {
   try {
-    const saved = localStorage.getItem('branding_spring_cert_data');
+    const saved = localStorage.getItem('infosys_springboard_cert_data') || localStorage.getItem('branding_spring_cert_data');
     const parsed = saved ? JSON.parse(saved) : {};
     const params = new URLSearchParams(window.location.search);
     return {
@@ -283,7 +283,7 @@ export default function App() {
           onSave={(updated) => {
             setCertData(updated);
             try {
-              localStorage.setItem('branding_spring_cert_data', JSON.stringify(updated));
+              localStorage.setItem('infosys_springboard_cert_data', JSON.stringify(updated));
             } catch {}
             navigate('/');
           }}

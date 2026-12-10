@@ -40,51 +40,51 @@ export function BrandMark({ variant = 'nav' }) {
       <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 0.96 }}>
         <span
           style={{
-            fontSize: 18,
-            fontWeight: 500,
+            fontSize: 23,
+            fontWeight: 600,
             letterSpacing: '-0.4px',
             color: '#ffffff',
           }}
         >
-          Infosys Springboard
+          Infosys
         </span>
         <span
           style={{
-            fontSize: 10.5,
+            fontSize: 13.5,
             fontWeight: 400,
-            letterSpacing: '0.4px',
-            color: '#b7c2df',
+            letterSpacing: '0.1px',
+            color: '#ffffff',
             marginTop: 2,
           }}
         >
-          Learning Hub
+          Springboard
         </span>
       </div>
     );
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 0.95 }}>
+    <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 0.96 }}>
       <span
         style={{
-            fontSize: 13.5,
-            fontWeight: 500,
-            letterSpacing: '-0.3px',
-            color: '#ffffff',
-          }}
-        >
-          Infosys Springboard
+          fontSize: 17.5,
+          fontWeight: 600,
+          letterSpacing: '-0.35px',
+          color: '#ffffff',
+        }}
+      >
+        Infosys
       </span>
       <span
         style={{
-          fontSize: 8.5,
+          fontSize: 10.5,
           fontWeight: 400,
-          letterSpacing: '0.35px',
-          color: '#b4bedb',
+          letterSpacing: '0.1px',
+          color: '#ffffff',
           marginTop: 1,
         }}
       >
-        Learning
+        Springboard
       </span>
     </div>
   );
