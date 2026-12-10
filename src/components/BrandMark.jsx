@@ -6,9 +6,9 @@ export function BrandMark({ variant = 'nav' }) {
       <div style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }}>
         <span
           style={{
-            fontSize: 22,
+            fontSize: 20,
             fontWeight: 700,
-            letterSpacing: '-0.5px',
+            letterSpacing: '-0.4px',
             color: '#0b76c8',
             lineHeight: 1,
           }}
@@ -23,9 +23,9 @@ export function BrandMark({ variant = 'nav' }) {
     return (
       <span
         style={{
-          fontSize: 24,
+          fontSize: 22,
           fontWeight: 700,
-          letterSpacing: '-0.5px',
+          letterSpacing: '-0.4px',
           color: '#007cc3',
           lineHeight: 1,
         }}
@@ -63,26 +63,24 @@ export function BrandMark({ variant = 'nav' }) {
     );
   }
 
-  // Default compact header wordmark matching Infosys Springboard light navbar
   return (
     <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 0.96 }}>
       <span
         style={{
-          fontSize: 18,
-          fontWeight: 700,
-          letterSpacing: '-0.4px',
-          color: '#007cc3',
+          fontSize: 17.5,
+          fontWeight: 600,
+          letterSpacing: '-0.35px',
+          color: '#ffffff',
         }}
       >
         Infosys
       </span>
       <span
         style={{
-          fontSize: 8.5,
-          fontWeight: 600,
-          letterSpacing: '0.6px',
-          color: '#1f2328',
-          textTransform: 'uppercase',
+          fontSize: 10.5,
+          fontWeight: 400,
+          letterSpacing: '0.1px',
+          color: '#ffffff',
           marginTop: 1,
         }}
       >
