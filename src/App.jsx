@@ -39,9 +39,7 @@ export default function App() {
   const [certData, setCertData] = useState(loadInitialCertData);
   const [slideTransition, setSlideTransition] = useState(false);
 
-  const [stage, setStage] = useState(() =>
-    window.location.pathname === '/' ? 'skeleton' : 'course'
-  );
+  const [stage, setStage] = useState('course');
   const [assistantInteractive, setAssistantInteractive] = useState(false);
   const [showCertModal, setShowCertModal] = useState(false);
   const [downloadBanner, setDownloadBanner] = useState(null);
@@ -68,11 +66,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (route === '/') {
-      startWebsiteSequence(false);
-    }
     return clearTimers;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   useEffect(() => {
